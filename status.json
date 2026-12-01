@@ -7,22 +7,22 @@
       "count": 771
     },
     "solidbunch/wordpress-core": {
-      "latest": "7.2-RC3",
+      "latest": "7.2-RC4",
       "latestStable": "7.1.5",
-      "count": 779
+      "count": 780
     }
   },
   "wordpress": {
     "latestStable": "7.1.5",
-    "latestPrerelease": "7.2-RC3"
+    "latestPrerelease": "7.2-RC4"
   },
   "pickup": {
-    "version": "7.2-RC3",
-    "publishedAt": "2026-11-24T15:33:52Z",
-    "observedAt": "2026-11-24T15:46:16Z",
-    "lagSeconds": 744,
+    "version": "7.2-RC4",
+    "publishedAt": "2026-12-01T15:13:26Z",
+    "observedAt": "2026-12-01T15:16:25Z",
+    "lagSeconds": 179,
     "batchSize": 1,
-    "previousCheckAt": "2026-11-24T15:30:44Z",
-    "reactionSeconds": 932
+    "previousCheckAt": "2026-12-01T15:00:43Z",
+    "reactionSeconds": 942
   }
 }
