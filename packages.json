@@ -1,6 +1,38 @@
 {
   "packages": {
     "solidbunch/wordpress-core-no-content": {
+      "7.2": {
+        "name": "solidbunch/wordpress-core-no-content",
+        "version": "7.2",
+        "type": "wordpress-core",
+        "description": "WordPress core without wp-content, the no-content release archive as published on wordpress.org",
+        "keywords": [
+          "wordpress",
+          "core",
+          "cms",
+          "no-content"
+        ],
+        "homepage": "https://wordpress.org",
+        "license": "GPL-2.0-or-later",
+        "support": {
+          "issues": "https://github.com/solidbunch/wordpress-core/issues",
+          "source": "https://github.com/solidbunch/wordpress-core"
+        },
+        "require": {
+          "php": ">=7.4"
+        },
+        "provide": {
+          "wordpress/core-implementation": "7.2"
+        },
+        "dist": {
+          "type": "zip",
+          "url": "https://downloads.wordpress.org/release/wordpress-7.2-no-content.zip",
+          "shasum": "8713a7e2dba2fc7fed66c9085ced2f38cc33bd44"
+        },
+        "extra": {
+          "mysql_version": "5.5.5"
+        }
+      },
       "7.1.5": {
         "name": "solidbunch/wordpress-core-no-content",
         "version": "7.1.5",
@@ -24675,6 +24707,42 @@
       }
     },
     "solidbunch/wordpress-core": {
+      "7.2": {
+        "name": "solidbunch/wordpress-core",
+        "version": "7.2",
+        "type": "wordpress-core",
+        "description": "WordPress core, the full release archive as published on wordpress.org",
+        "keywords": [
+          "wordpress",
+          "core",
+          "cms"
+        ],
+        "homepage": "https://wordpress.org",
+        "license": "GPL-2.0-or-later",
+        "support": {
+          "issues": "https://github.com/solidbunch/wordpress-core/issues",
+          "source": "https://github.com/solidbunch/wordpress-core"
+        },
+        "require": {
+          "php": ">=7.4"
+        },
+        "provide": {
+          "wordpress/core-implementation": "7.2"
+        },
+        "source": {
+          "type": "git",
+          "url": "https://github.com/WordPress/WordPress.git",
+          "reference": "7.2"
+        },
+        "dist": {
+          "type": "zip",
+          "url": "https://downloads.wordpress.org/release/wordpress-7.2.zip",
+          "shasum": "9f3496c6e1d8f6a7d7fe14fffaf9d67af2cb8e17"
+        },
+        "extra": {
+          "mysql_version": "5.5.5"
+        }
+      },
       "7.2-RC6": {
         "name": "solidbunch/wordpress-core",
         "version": "7.2-RC6",
